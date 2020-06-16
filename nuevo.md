@@ -1,0 +1,1 @@
+![](https://www.google.com/search?q=espina+de+pescado&sxsrf=ALeKk01Rr5Ufj_6CAVGoSxtGpFXX3nK00A:1592316625807&tbm=isch&source=iu&ictx=1&fir=9ezcjmPNN4h8JM%253A%252CxPlNPIOxUB9baM%252C%252Fm%252F0fsny&vet=1&usg=AI4_-kTt2fdjKh4sVYr4W8tqmhRuYVZ_bA&sa=X&ved=2ahUKEwiHkufWwYbqAhWlmuAKHW3RDtgQ_B0wGXoECAsQAw#imgrc=9ezcjmPNN4h8JM:)
